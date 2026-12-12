@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#14161a" />
+    <title>Puzzle-Shooter</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #14161a;
+        overflow: hidden;
+        /* No pull-to-refresh, swipe-back, double-tap zoom or text selection while playing. */
+        overscroll-behavior: none;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-touch-callout: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #game {
+        position: fixed;
+        inset: 0;
+      }
+      #rotate {
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 12px;
+        background: #14161a;
+        color: #e8e8e8;
+        font: 600 18px system-ui, sans-serif;
+        text-align: center;
+      }
+      #rotate span {
+        font-size: 48px;
+      }
+      /* Landscape-only game: ask phones held upright to rotate. */
+      @media (orientation: portrait) and (pointer: coarse) {
+        #rotate {
+          display: flex;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="rotate"><span>⟳</span>Rotate your phone to landscape</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
