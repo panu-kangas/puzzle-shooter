@@ -10,6 +10,7 @@ real-time action: in the **planning phase** (paused) the player sets the escort'
 loadout within a budget; in the **execution phase** the escort follows the plan while the player moves and
 fights to protect it. Fail → back to planning with the plan kept. Success → 1–5 stars.
 Full concept: [docs/DESIGN.md](docs/DESIGN.md). Milestones and what's next: [docs/ROADMAP.md](docs/ROADMAP.md).
+Agent pipeline (how issues become PRs): [docs/PIPELINE_PLAN.md](docs/PIPELINE_PLAN.md).
 
 ## Commands
 

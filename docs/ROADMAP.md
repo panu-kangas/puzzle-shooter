@@ -4,7 +4,7 @@ The biggest risk is **whether planning + real-time defending is fun together, pl
 Everything before Milestone 2 exists to answer that question as cheaply as possible, with grey boxes and no art,
 playtested on a real phone.
 
-Development runs through the agent pipeline (`panu-kangas/agent-pipeline`): features are written as
+Development runs through the [agent pipeline](PIPELINE_PLAN.md): features are written as
 GitHub issues, an agent implements them as PRs, and each PR is playtested from its preview link on the phone.
 
 ## Recommended tech stack
