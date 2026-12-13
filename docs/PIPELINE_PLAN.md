@@ -342,6 +342,10 @@ Each milestone is usable on its own. Test it with a throwaway issue before movin
 - Private reusable workflows need: shared repo → Settings → Actions → General → Access →
   "Accessible from repositories owned by the user". Install the GitHub App on the shared repo too, so
   runs can check out its instruction files.
+- **Version tags:** tag the shared repo (`v1`, `v2`, …) and point each game's caller at a tag
+  (`…/agent.yml@v1`), so a game stays on a known-good pipeline while the next version is tried out.
+- **Templates:** a `templates/` folder with the caller workflow, a starter `CLAUDE.md` (sections above),
+  the PR template and `setup-labels.sh`, plus a README checklist for connecting a new game repo.
 - *Done when:* both games run the pipeline from the shared repo, and a new game can be connected in under 15 minutes.
 
 ---
