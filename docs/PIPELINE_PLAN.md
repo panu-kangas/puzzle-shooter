@@ -248,7 +248,7 @@ Pipeline files in this repo, split into **general** (would move to a shared repo
 **game-specific** (stays here):
 
 ```
-puzzle-shooter/
+thornpath/
 ├── .github/
 │   ├── workflows/
 │   │   ├── agent.yml              ← general: the pipeline workflow (all events in section 4)

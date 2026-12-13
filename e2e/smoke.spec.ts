@@ -9,7 +9,7 @@ test('game boots on a landscape phone without errors', async ({ page }) => {
 
   await page.goto('/');
   await expect(page.locator('#game canvas')).toBeVisible();
-  await page.waitForFunction(() => window.__PUZZLE_SHOOTER__?.ready === true);
+  await page.waitForFunction(() => window.__THORNPATH__?.ready === true);
   await expect(page.locator('#rotate')).toBeHidden();
 
   expect(errors).toEqual([]);

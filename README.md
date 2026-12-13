@@ -1,4 +1,4 @@
-# Puzzle-Shooter
+# Thornpath *(codename)*
 
 > Plan the escort like a puzzle, then fight for it yourself.
 

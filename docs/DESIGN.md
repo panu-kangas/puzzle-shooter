@@ -1,4 +1,4 @@
-# Puzzle-Shooter *(working title)*
+# Thornpath *(codename; final title still open)*
 
 > **Plan the escort like a puzzle, then fight for it yourself.**
 > Every level is a route-planning puzzle with a real-time action phase on top: you plot the
@@ -85,7 +85,7 @@ The mechanics are setting-agnostic, so build the prototype with **grey boxes** a
 - Are enemies deterministic (same every run)? That's good for puzzles: failure is learnable.
 - Perspective: top-down 2D is the obvious fit. Confirm in the prototype.
 - **Action-phase controls on a phone** (the biggest unknown): move + auto-aim vs twin-stick vs tap-to-target. Answer by playtesting on a real phone in M1.
-- Final name.
+- Final name. *Thornpath* is the codename until then.
 
 ## Goals
 

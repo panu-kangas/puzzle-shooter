@@ -46,7 +46,7 @@ export class GameScene extends Phaser.Scene {
       })
       .setOrigin(1, 1);
 
-    window.__PUZZLE_SHOOTER__ = { ready: true };
+    window.__THORNPATH__ = { ready: true };
   }
 
   update(_time: number, deltaMs: number) {

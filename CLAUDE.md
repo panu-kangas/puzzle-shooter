@@ -1,4 +1,4 @@
-# Puzzle-Shooter: notes for agents
+# Thornpath: notes for agents
 
 This file is read automatically by Claude Code, both in the agent pipeline and in local sessions.
 Keep it short and current: update it when a feature adds a system or a convention future work must know.

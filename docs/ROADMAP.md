@@ -1,4 +1,4 @@
-# Roadmap: Puzzle-Shooter
+# Roadmap: Thornpath
 
 The biggest risk is **whether planning + real-time defending is fun together, played with thumbs on a phone**.
 Everything before Milestone 2 exists to answer that question as cheaply as possible, with grey boxes and no art,
@@ -49,7 +49,7 @@ Touch is the primary source; mouse/keyboard map onto the same actions. That lets
 ## Milestones
 
 ### M0: Project setup *(an evening, done by hand, not through the pipeline)*
-- [x] Create the code repo `puzzle-shooter` (separate from this idea repo), with Vite + TS + Phaser scaffold
+- [x] Create the code repo `thornpath` (separate from the idea repo), with Vite + TS + Phaser scaffold
 - [x] Folder layout: `sim/`, `render/`, `levels/` (`input/`, `ui/` get added with the first code that needs them)
 - [x] Landscape-only canvas that scales to the phone screen, with a "rotate your phone" screen in portrait; block pull-to-refresh / swipe gestures; auto-pause on focus loss
 - [x] Vitest + one sim test, Playwright smoke test, CI workflow
